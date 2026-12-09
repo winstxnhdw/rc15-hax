@@ -1,4 +1,4 @@
-FROM mcr.microsoft.com/dotnet/sdk:11.0.100
+FROM mcr.microsoft.com/dotnet/sdk:11.0.101
 
 WORKDIR /app
 COPY . .
